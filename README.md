@@ -5,9 +5,9 @@
 
 ## Скачать
 
-[Скачать pixelio 0.1.1 beta 1 для Apple Silicon](https://github.com/maksim-dev1/pixelio-releases/releases/download/v0.1.1-beta.1/pixelio-0.1.1-beta.1-unnotarized-arm64.dmg)
+[Скачать pixelio 0.1.2 beta 1 для Apple Silicon](https://github.com/maksim-dev1/pixelio-releases/releases/download/v0.1.2-beta.1/pixelio-0.1.2-beta.1-unnotarized-arm64.dmg)
 
-[Страница выпуска, инструкция и SHA-256](https://github.com/maksim-dev1/pixelio-releases/releases/tag/v0.1.1-beta.1)
+[Страница выпуска, инструкция и SHA-256](https://github.com/maksim-dev1/pixelio-releases/releases/tag/v0.1.2-beta.1)
 
 Нужен **Mac с Apple Silicon (M1 или новее), macOS 14.4+**. Intel не поддерживается
 этой сборкой. На другом Mac версия ещё не проверена.
