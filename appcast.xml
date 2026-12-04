@@ -1,0 +1,32 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>pixelio</title>
+        <item>
+            <title>0.1.1</title>
+            <pubDate>Fri, 04 Dec 2026 17:43:39 +0500</pubDate>
+            <link>https://github.com/maksim-dev1/pixelio-releases/releases</link>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<p>pixelio 0.1.1 beta 1<br>
+<br>
+• Проверка и установка подписанных обновлений из приложения.<br>
+• Обновлённые настройки и управление мониторами в челке.<br>
+• Отдельный выбор моделей для диктовки и расшифровки записей.<br>
+• Явное скачивание и удаление моделей; скачанные модели готовятся автоматически.<br>
+• Из интеграций оставлено управление мониторами, остальные временно скрыты.<br>
+• Удалён персонаж Mochi и его звуки. Оставлен призрак.<br>
+<br>
+Apple Silicon, macOS 14.4 и новее. Тестовая сборка без нотариализации.<br>
+</p>
+]]></description>
+            <enclosure url="https://github.com/maksim-dev1/pixelio-releases/releases/download/v0.1.1-beta.1/pixelio-0.1.1-beta.1-unnotarized-arm64.dmg" length="63555454" type="application/octet-stream" sparkle:edSignature="wC5wKYk/tRvrX29P7p59EbkdWUa8Tl3XR5i6+ko5qfqbUCu9aKx2vnmCqWXA8+2OwKGkJHMwZjlvkDpYB7Y+Cg=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: PKj0yssxKYWMYf2/z7GMhqC/UTXhbCdkIrWXDbDD1cL01WVnz751r+Z5glRpXJJPfo4cfVn1exd/ZoT0tlMjBw==
+length: 2198
+-->
