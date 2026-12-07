@@ -4,25 +4,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>pixelio</title>
         <item>
-            <title>0.1.2</title>
-            <pubDate>Fri, 04 Dec 2026 18:17:13 +0500</pubDate>
+            <title>0.1.3</title>
+            <pubDate>Mon, 07 Dec 2026 11:19:24 +0500</pubDate>
             <link>https://github.com/maksim-dev1/pixelio-releases/releases</link>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p>pixelio 0.1.2 beta 1<br>
+            <description><![CDATA[<p>pixelio 0.1.3 beta 1<br>
 <br>
-• Новая иконка приложения: светлый призрак с оранжевым пикселем на графитовом фоне.<br>
-• Иконка подготовлена для всех размеров macOS, включая Retina.<br>
+• Нагрузка Mac: отдельная вкладка с графиками CPU и памяти, swap и оценкой запаса для параллельных сборок.<br>
+• Краткие CPU/RAM видны прямо в закрытой челке. Расчёты используют характеристики текущего Mac.<br>
+• VPN: обход выбранных приложений и их помощников, включая приложения внутри iOS Simulator при выборе Simulator или Device Hub.<br>
+• Обновлены экран VPN и выбор приложений. Исключения для сайтов и сетей сохранены.<br>
+• Добавлен раздел обучения функциям pixelio с пошаговыми демонстрациями.<br>
+<br>
+Для обхода приложений может потребоваться обновить VPN-помощник: отключить VPN, удалить помощник в дополнительных настройках и настроить подключение заново.<br>
 <br>
 Apple Silicon, macOS 14.4 и новее. Тестовая сборка без нотариализации.<br>
 </p>
 ]]></description>
-            <enclosure url="https://github.com/maksim-dev1/pixelio-releases/releases/download/v0.1.2-beta.1/pixelio-0.1.2-beta.1-unnotarized-arm64.dmg" length="65314684" type="application/octet-stream" sparkle:edSignature="hy6BgrUm08tBwHR1LFpIWwP2/RmlKPRHqtH4CnKIfbCS0laZbz8vZBzmJVr/70+wrQFp+rbvIIWQKuhZQC5BBw=="></enclosure>
+            <enclosure url="https://github.com/maksim-dev1/pixelio-releases/releases/download/v0.1.3-beta.1/pixelio-0.1.3-beta.1-unnotarized-arm64.dmg" length="65633064" type="application/octet-stream" sparkle:edSignature="qnPZA8exrBtmEQ2UB1k8CwrT2y4pcoWYfpS+V5VK9bd++DqzIZAuC4lVYzQdxmGfXOwJpLUDlSbA9BHNPjQkCw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YUJnAj4BvU5k7YI/xB89XIZbqxvoBhW+z2McdPyA96/CSYguQy/GftZrStGk/vLAW/8Upmz/i9RsQwVC1oiEAQ==
-length: 1719
+edSignature: AR/jd4Zk95IBdmbCrZmG0LQeLDRL0D+bTOYX1OrACnpJuXLcOZuZd7Jox1gWGW1o2MXdCzg7uqaasAO2BGYDBw==
+length: 2600
 -->

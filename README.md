@@ -5,9 +5,9 @@
 
 ## Скачать
 
-[Скачать pixelio 0.1.2 beta 1 для Apple Silicon](https://github.com/maksim-dev1/pixelio-releases/releases/download/v0.1.2-beta.1/pixelio-0.1.2-beta.1-unnotarized-arm64.dmg)
+[Скачать pixelio 0.1.3 beta 1 для Apple Silicon](https://github.com/maksim-dev1/pixelio-releases/releases/download/v0.1.3-beta.1/pixelio-0.1.3-beta.1-unnotarized-arm64.dmg)
 
-[Страница выпуска, инструкция и SHA-256](https://github.com/maksim-dev1/pixelio-releases/releases/tag/v0.1.2-beta.1)
+[Страница выпуска, инструкция и SHA-256](https://github.com/maksim-dev1/pixelio-releases/releases/tag/v0.1.3-beta.1)
 
 Нужен **Mac с Apple Silicon (M1 или новее), macOS 14.4+**. Intel не поддерживается
 этой сборкой. На другом Mac версия ещё не проверена.
@@ -40,6 +40,11 @@ macOS может заблокировать первый запуск. Если 
   Для диктовки и записей можно выбрать разные модели.
 - Микрофон и звук системы требуют отдельных разрешений.
 - Управление внешними мониторами доступно во вкладке **Мониторы**.
+- Вкладка **Нагрузка** показывает графики CPU и RAM, swap и оценку запаса.
+  Краткие CPU/RAM видны в закрытой челке; расчёты учитывают текущий Mac.
+- В настройках **VPN** можно выбрать приложения для прямого подключения.
+  При выборе Simulator или Device Hub обход включает приложения внутри iOS Simulator.
+- Раздел **Обучение** знакомит с функциями приложения.
 - Персонаж приложения — анимированный призрак.
 
 ## Обновления
@@ -56,3 +61,13 @@ macOS может заблокировать первый запуск. Если 
 приложения находится в отдельном приватном репозитории. Автоматические source
 архивы GitHub здесь относятся только к этому README, а не к исходникам приложения.
 Лицензии зависимостей лежат внутри приложения в `Contents/Resources/ThirdPartyLicenses`.
+
+## VPN-ядро: исходники
+
+В приложение включён неизменённый sing-box 1.14.7 (GPL-3.0-or-later), revision
+`36c518d82febfc36a2ce65ab5557ab14948e9afa`.
+[Исходники ядра и зависимости для darwin/arm64](https://github.com/maksim-dev1/pixelio-releases/releases/download/v0.1.3-beta.1/sing-box-1.14.7-corresponding-source.tar.gz)
+содержат upstream-код, оригинальные архивы Go-зависимостей, версии и инструкции сборки.
+[Upstream sing-box](https://github.com/SagerNet/sing-box/tree/v1.14.7),
+[исходники и сборка Cronet](https://github.com/SagerNet/cronet-go).
+Архив не содержит приватных исходников pixelio.
