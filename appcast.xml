@@ -4,30 +4,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>pixelio</title>
         <item>
-            <title>0.1.3</title>
-            <pubDate>Mon, 07 Dec 2026 11:19:24 +0500</pubDate>
+            <title>0.1.4</title>
+            <pubDate>Mon, 07 Dec 2026 12:24:39 +0500</pubDate>
             <link>https://github.com/maksim-dev1/pixelio-releases/releases</link>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p>pixelio 0.1.3 beta 1<br>
+            <description><![CDATA[<p>pixelio 0.1.4 beta 1<br>
 <br>
-• Нагрузка Mac: отдельная вкладка с графиками CPU и памяти, swap и оценкой запаса для параллельных сборок.<br>
-• Краткие CPU/RAM видны прямо в закрытой челке. Расчёты используют характеристики текущего Mac.<br>
-• VPN: обход выбранных приложений и их помощников, включая приложения внутри iOS Simulator при выборе Simulator или Device Hub.<br>
-• Обновлены экран VPN и выбор приложений. Исключения для сайтов и сетей сохранены.<br>
-• Добавлен раздел обучения функциям pixelio с пошаговыми демонстрациями.<br>
+• Исправлен обход VPN для Simdeck: исключение включает приложения и фоновые службы внутри iOS Simulator, а не только сам Simdeck.<br>
+• Добавлена проверка версии VPN-помощника. Старый помощник больше не принимает правило Simdeck без нужной поддержки.<br>
+• Сохранённые исключения сохраняются; обход Apple Simulator и Device Hub работает как прежде.<br>
 <br>
-Для обхода приложений может потребоваться обновить VPN-помощник: отключить VPN, удалить помощник в дополнительных настройках и настроить подключение заново.<br>
+Для применения исправления: отключите VPN, удалите помощник в дополнительных настройках VPN и настройте подключение заново. macOS может попросить подтверждение. Затем снова подключите VPN.<br>
 <br>
 Apple Silicon, macOS 14.4 и новее. Тестовая сборка без нотариализации.<br>
 </p>
 ]]></description>
-            <enclosure url="https://github.com/maksim-dev1/pixelio-releases/releases/download/v0.1.3-beta.1/pixelio-0.1.3-beta.1-unnotarized-arm64.dmg" length="65633064" type="application/octet-stream" sparkle:edSignature="qnPZA8exrBtmEQ2UB1k8CwrT2y4pcoWYfpS+V5VK9bd++DqzIZAuC4lVYzQdxmGfXOwJpLUDlSbA9BHNPjQkCw=="></enclosure>
+            <enclosure url="https://github.com/maksim-dev1/pixelio-releases/releases/download/v0.1.4-beta.1/pixelio-0.1.4-beta.1-unnotarized-arm64.dmg" length="65550990" type="application/octet-stream" sparkle:edSignature="glk/SCSi63mTv+yhi+EFB4+plR0k/g4jJwsQe1+OOCXaVBz4yrwZzK9jxjSzYz4ZZKymxuxohFcQurFP65qNCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AR/jd4Zk95IBdmbCrZmG0LQeLDRL0D+bTOYX1OrACnpJuXLcOZuZd7Jox1gWGW1o2MXdCzg7uqaasAO2BGYDBw==
-length: 2600
+edSignature: V5txBXaHL7FpI53G0nyKRvpg+FzO2RGKhtpwMV8ZxCmyCmK6CSaLFoufhMPqo8Ig3S9GHhKWUAXtYurbkmN6Dg==
+length: 2375
 -->

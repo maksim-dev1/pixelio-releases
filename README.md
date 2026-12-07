@@ -5,9 +5,9 @@
 
 ## Скачать
 
-[Скачать pixelio 0.1.3 beta 1 для Apple Silicon](https://github.com/maksim-dev1/pixelio-releases/releases/download/v0.1.3-beta.1/pixelio-0.1.3-beta.1-unnotarized-arm64.dmg)
+[Скачать pixelio 0.1.4 beta 1 для Apple Silicon](https://github.com/maksim-dev1/pixelio-releases/releases/download/v0.1.4-beta.1/pixelio-0.1.4-beta.1-unnotarized-arm64.dmg)
 
-[Страница выпуска, инструкция и SHA-256](https://github.com/maksim-dev1/pixelio-releases/releases/tag/v0.1.3-beta.1)
+[Страница выпуска, инструкция и SHA-256](https://github.com/maksim-dev1/pixelio-releases/releases/tag/v0.1.4-beta.1)
 
 Нужен **Mac с Apple Silicon (M1 или новее), macOS 14.4+**. Intel не поддерживается
 этой сборкой. На другом Mac версия ещё не проверена.
@@ -61,6 +61,8 @@ macOS может заблокировать первый запуск. Если 
 приложения находится в отдельном приватном репозитории. Автоматические source
 архивы GitHub здесь относятся только к этому README, а не к исходникам приложения.
 Лицензии зависимостей лежат внутри приложения в `Contents/Resources/ThirdPartyLicenses`.
+
+Для обхода приложений iOS Simulator через Simdeck требуется обновлённый VPN-помощник. После установки отключите VPN, удалите помощник в дополнительных настройках VPN, настройте подключение заново и подключитесь.
 
 ## VPN-ядро: исходники
 
